@@ -1,0 +1,504 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindora | My Study Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span>✦</span>
+            <div>
+                <h2>mindora</h2>
+                <small>YOUR STUDY UNIVERSE</small>
+            </div>
+        </div>
+
+        <div class="profile">
+            <div class="avatar">M</div>
+            <div>
+                <strong>My Study Space</strong>
+                <small>One day at a time ♡</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">YOUR SPACE</p>
+
+        <nav>
+            <button class="nav-btn active" data-page="dashboard">⌂ Dashboard</button>
+            <button class="nav-btn" data-page="focus">◷ Focus Studio</button>
+            <button class="nav-btn" data-page="missions">✧ Daily Missions</button>
+            <button class="nav-btn" data-page="progress">▥ My Progress</button>
+            <button class="nav-btn" data-page="achievements">☆ Achievements</button>
+            <button class="nav-btn" data-page="settings">⚙ Settings</button>
+        </nav>
+
+        <div class="sidebar-note">
+            <strong>♡ A LITTLE REMINDER</strong>
+            <p>You don't need a perfect day. Just a little progress.</p>
+        </div>
+
+        <button id="themeButton" class="theme-button">
+            ☾ Dark Theme
+        </button>
+
+        <small class="sidebar-footer">
+            MADE WITH ♡ AND A LITTLE CURIOSITY
+        </small>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+                <h1 id="pageTitle">Welcome back! ✨</h1>
+            </div>
+            <div class="date-card" id="currentDate"></div>
+        </header>
+
+
+        <!-- 1. DASHBOARD -->
+        <section class="page" id="dashboard">
+
+            <div class="welcome-banner">
+                <div>
+                    <span class="eyebrow">A NEW DAY, A NEW CHANCE</span>
+                    <h2 id="greeting">Let's make today count.</h2>
+                    <p>Little efforts today make a difference tomorrow.</p>
+
+                    <button class="primary-btn" data-go="focus">
+                        Start studying →
+                    </button>
+                </div>
+
+                <div class="banner-art">✿ ✧</div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <h2>Your little progress</h2>
+                    <p>Every minute counts. Look how far you've come!</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card lavender">
+                    <span>Today's Study</span>
+                    <strong id="todayTime">0 min</strong>
+                    <small>Time spent learning</small>
+                </div>
+
+                <div class="stat-card peach">
+                    <span>This Week</span>
+                    <strong id="weekTime">0 min</strong>
+                    <small>Your weekly effort</small>
+                </div>
+
+                <div class="stat-card mint">
+                    <span>Study Streak</span>
+                    <strong id="streakCount">0 days</strong>
+                    <small>Keep your rhythm</small>
+                </div>
+
+                <div class="stat-card yellow">
+                    <span>Mission Wins</span>
+                    <strong id="missionCount">0 / 0</strong>
+                    <small>Today's little victories</small>
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-grid">
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Your study activity</h3>
+                            <p>Last seven days</p>
+                        </div>
+                        <span>▥</span>
+                    </div>
+
+                    <div class="bar-chart" id="dashboardChart"></div>
+                </div>
+
+
+                <div class="panel mood-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>How's your vibe today?</h3>
+                            <p>Take a little moment for yourself.</p>
+                        </div>
+                        <span>♡</span>
+                    </div>
+
+                    <div class="mood-options">
+                        <button data-mood="Happy">:)</button>
+                        <button data-mood="Okay">:|</button>
+                        <button data-mood="Tired">zZ</button>
+                        <button data-mood="Stressed">:/</button>
+                    </div>
+
+                    <p id="moodMessage" class="mood-message">
+                        Choose your mood.
+                    </p>
+
+                    <p id="motivationText" class="motivation">
+                        Every small effort matters.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Today's missions ✧</h3>
+                        <p>Small steps, big dreams.</p>
+                    </div>
+                    <button class="text-btn" data-go="missions">
+                        View all →
+                    </button>
+                </div>
+
+                <div id="dashboardMissions"></div>
+            </div>
+
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Recently studied</h3>
+                        <p>Your latest study sessions.</p>
+                    </div>
+                    <button class="text-btn" data-go="progress">
+                        See history →
+                    </button>
+                </div>
+
+                <div id="recentSessions"></div>
+            </div>
+
+        </section>
+
+
+        <!-- 2. FOCUS STUDIO -->
+        <section class="page hidden" id="focus">
+
+            <div class="page-intro">
+                <span class="eyebrow">YOUR TIME TO SHINE</span>
+                <h2>Welcome to Focus Studio ✦</h2>
+                <p>One task. One session. Your own little progress.</p>
+            </div>
+
+            <div class="focus-layout">
+
+                <div class="panel focus-settings">
+
+                    <h3>Plan your session</h3>
+
+                    <label for="focusSubject">Choose a subject</label>
+
+                    <select id="focusSubject">
+                        <option value="">Select subject</option>
+                        <option>Mathematics</option>
+                        <option>Science</option>
+                        <option>English</option>
+                        <option>Social Studies</option>
+                        <option>Hindi</option>
+                        <option>Telugu</option>
+                        <option>Other</option>
+                    </select>
+
+                    <input id="customSubject" type="text"
+                           placeholder="Enter your subject"
+                           maxlength="40" class="hidden">
+
+                    <label for="focusTask">What are you studying?</label>
+
+                    <input id="focusTask" type="text"
+                           placeholder="Eg. Reflection of Light"
+                           maxlength="100">
+
+                    <label for="focusDuration">Choose your study time</label>
+
+                    <select id="focusDuration">
+                        <option value="15">15 minutes</option>
+                        <option value="25" selected>25 minutes</option>
+                        <option value="30">30 minutes</option>
+                        <option value="45">45 minutes</option>
+                        <option value="60">1 hour</option>
+                        <option value="90">1 hour 30 minutes</option>
+                        <option value="120">2 hours</option>
+                        <option value="150">2 hours 30 minutes</option>
+                        <option value="180">3 hours</option>
+                        <option value="240">4 hours</option>
+                        <option value="300">5 hours</option>
+                        <option value="360">6 hours</option>
+                    </select>
+
+                    <p id="timerMessage" class="form-message"></p>
+
+                </div>
+
+
+                <div class="panel timer-panel">
+
+                    <span class="eyebrow">YOUR FOCUS TIME</span>
+
+                    <div class="timer-circle">
+                        <div>
+                            <strong id="timerDisplay">25:00</strong>
+                            <small id="timerStatus">READY WHEN YOU ARE</small>
+                        </div>
+                    </div>
+
+                    <p id="focusDescription">
+                        Ready to make a little progress?
+                    </p>
+
+                    <div class="timer-buttons">
+                        <button class="primary-btn" id="startTimer">Start</button>
+                        <button class="secondary-btn" id="pauseTimer">Pause</button>
+                        <button class="secondary-btn" id="finishTimer">Finish</button>
+                    </div>
+
+                    <button id="resetTimer" class="text-btn">
+                        ↻ Reset timer
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="small-tip">
+                ✨ Tip: Take short breaks during long study sessions.
+            </div>
+
+        </section>
+
+
+        <!-- 3. DAILY MISSIONS -->
+        <section class="page hidden" id="missions">
+
+            <div class="page-intro">
+                <span class="eyebrow">YOUR DAILY PLAN</span>
+                <h2>Today's Missions ✧</h2>
+                <p>Make your goals smaller and your progress bigger.</p>
+            </div>
+
+            <div class="panel">
+                <h3>Create a new mission</h3>
+
+                <form id="missionForm">
+
+                    <input id="missionInput" type="text"
+                           placeholder="Eg. Finish Mathematics exercise 3.1"
+                           maxlength="100" required>
+
+                    <select id="missionSubject">
+                        <option value="General">General</option>
+                        <option>Mathematics</option>
+                        <option>Science</option>
+                        <option>English</option>
+                        <option>Social Studies</option>
+                        <option>Hindi</option>
+                        <option>Telugu</option>
+                    </select>
+
+                    <button class="primary-btn" type="submit">
+                        + Add Mission
+                    </button>
+
+                </form>
+            </div>
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Your mission board</h3>
+                        <p id="missionSummary">0 completed</p>
+                    </div>
+                    <span>♡</span>
+                </div>
+
+                <div id="missionList"></div>
+            </div>
+
+        </section>
+
+
+        <!-- 4. MY PROGRESS -->
+        <section class="page hidden" id="progress">
+
+            <div class="page-intro">
+                <span class="eyebrow">LOOK AT YOU GO!</span>
+                <h2>My Progress ✨</h2>
+                <p>Your efforts are adding up, one day at a time.</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card lavender">
+                    <span>Total Study Time</span>
+                    <strong id="totalTime">0 min</strong>
+                </div>
+
+                <div class="stat-card peach">
+                    <span>Study Sessions</span>
+                    <strong id="totalSessions">0</strong>
+                </div>
+
+                <div class="stat-card mint">
+                    <span>Current Streak</span>
+                    <strong id="progressStreak">0 days</strong>
+                </div>
+
+                <div class="stat-card yellow">
+                    <span>Most Productive Day</span>
+                    <strong id="bestDay">--</strong>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>My weekly study goal</h3>
+                        <p>Little by little, you get there.</p>
+                    </div>
+                    <span>🎯</span>
+                </div>
+
+                <label for="weeklyGoal">Weekly target in minutes</label>
+
+                <div class="goal-controls">
+                    <input id="weeklyGoal" type="number"
+                           min="1" max="10080" value="600">
+
+                    <button id="saveGoal" class="primary-btn">
+                        Save Goal
+                    </button>
+                </div>
+
+                <div class="goal-track">
+                    <div id="goalFill" class="goal-fill"></div>
+                </div>
+
+                <p id="goalText" class="motivation">
+                    Your next little milestone starts here.
+                </p>
+            </div>
+
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Seven-day activity</h3>
+                        <p>Your study journey over the last seven days.</p>
+                    </div>
+                </div>
+
+                <div class="bar-chart large-chart" id="progressChart"></div>
+            </div>
+
+
+            <div class="panel">
+                <h3>Subject-wise progress</h3>
+                <p class="subtext">Where did your study time go?</p>
+                <div id="subjectProgress"></div>
+            </div>
+
+
+            <div class="panel">
+                <h3>My study history</h3>
+                <p class="subtext">Your saved study sessions.</p>
+                <div id="studyHistory"></div>
+            </div>
+
+        </section>
+
+
+        <!-- 5. ACHIEVEMENTS -->
+        <section class="page hidden" id="achievements">
+
+            <div class="page-intro">
+                <span class="eyebrow">LITTLE WINS DESERVE CELEBRATION</span>
+                <h2>Achievement Gallery 🏆</h2>
+                <p>Every milestone tells a story of effort.</p>
+            </div>
+
+            <div class="achievement-summary">
+                <strong id="badgeCount">0 / 8</strong>
+                <span>Achievements unlocked</span>
+            </div>
+
+            <div class="achievement-grid" id="achievementGallery"></div>
+
+            <div class="small-tip">
+                ♡ Keep showing up. Your next badge is waiting!
+            </div>
+
+        </section>
+
+
+        <!-- 6. SETTINGS -->
+        <section class="page hidden" id="settings">
+
+            <div class="page-intro">
+                <span class="eyebrow">YOUR SPACE, YOUR CHOICE</span>
+                <h2>Mindora Settings ⚙</h2>
+                <p>Manage your study space and start fresh whenever you want.</p>
+            </div>
+
+            <div class="panel">
+
+                <h3>Start a fresh journey ♡</h3>
+
+                <p class="subtext">
+                    This will clear your saved study sessions, missions,
+                    moods, achievements and weekly goal.
+                </p>
+
+                <br>
+
+                <button id="resetAllData" class="secondary-btn">
+                    ↻ Reset Mindora from the beginning
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            Made with ♡ by a student, for students.
+            <strong>Mindora ✦</strong>
+        </footer>
+
+    </main>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

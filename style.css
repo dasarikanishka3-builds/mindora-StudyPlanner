@@ -1,0 +1,1090 @@
+/* =================================
+   MINDORA - MY STUDY UNIVERSE
+   Made with curiosity ♡
+================================= */
+
+
+/* 1. BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: #f6f1fc;
+    color: #30283c;
+    transition: 0.3s;
+}
+
+button, input, select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* 2. SIDEBAR */
+
+.sidebar {
+    width: 255px;
+    background: #e9def9;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.logo > span {
+    font-size: 32px;
+    color: #895cc5;
+}
+
+.logo h2 {
+    font-size: 29px;
+    color: #69449e;
+    letter-spacing: 1px;
+}
+
+.logo small {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #79638f;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255,255,255,0.65);
+    padding: 13px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.avatar {
+    background: #b89bdf;
+    color: white;
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.profile strong,
+.profile small {
+    display: block;
+}
+
+.profile small {
+    margin-top: 5px;
+    color: #877394;
+    font-size: 11px;
+}
+
+.menu-heading {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8d789f;
+    margin-bottom: 12px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.nav-btn {
+    border: none;
+    padding: 13px;
+    text-align: left;
+    border-radius: 12px;
+    background: transparent;
+    color: #625271;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+    background: #ffffff;
+    color: #7950b6;
+    font-weight: bold;
+    transform: translateX(3px);
+}
+
+.sidebar-note {
+    margin-top: auto;
+    padding: 16px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 15px;
+    line-height: 1.6;
+}
+
+.sidebar-note strong {
+    font-size: 11px;
+    color: #805aa9;
+}
+
+.sidebar-note p {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #6e607b;
+}
+
+.theme-button {
+    padding: 12px;
+    border: 1px solid #c9b4e4;
+    border-radius: 12px;
+    background: transparent;
+    color: #71528f;
+    margin-top: 15px;
+}
+
+.sidebar-footer {
+    margin-top: 20px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #89779c;
+}
+
+
+/* 3. MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #9775b9;
+    font-weight: bold;
+}
+
+.topbar h1 {
+    font-size: 30px;
+    margin-top: 8px;
+}
+
+.date-card {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 13px;
+    color: #76579a;
+    font-size: 13px;
+}
+
+
+/* 4. PAGES */
+
+.page.hidden,
+.hidden {
+    display: none !important;
+}
+
+.page-intro {
+    margin-bottom: 24px;
+}
+
+.page-intro h2 {
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.page-intro p {
+    color: #887b93;
+    font-size: 14px;
+}
+
+.section-heading {
+    margin: 28px 0 16px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+}
+
+.section-heading p {
+    color: #94879e;
+    margin-top: 6px;
+    font-size: 13px;
+}
+
+
+/* 5. WELCOME BANNER */
+
+.welcome-banner {
+    background: linear-gradient(120deg, #d9c5f4, #f4d8e8);
+    border-radius: 22px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 205px;
+    overflow: hidden;
+}
+
+.welcome-banner h2 {
+    font-size: 27px;
+    margin: 13px 0;
+    color: #463456;
+}
+
+.welcome-banner p {
+    color: #705d7d;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.banner-art {
+    font-size: 65px;
+    color: #946bc1;
+    transform: rotate(-12deg);
+}
+
+
+/* 6. BUTTONS */
+
+.primary-btn {
+    background: #8960bd;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 11px;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.primary-btn:hover {
+    background: #7047a4;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: #f1e9f9;
+    color: #7958a0;
+    border: 1px solid #dfcfea;
+    padding: 11px 16px;
+    border-radius: 10px;
+}
+
+.secondary-btn:hover {
+    background: #e4d5f4;
+}
+
+.text-btn {
+    border: none;
+    background: transparent;
+    color: #8b64b7;
+    padding: 8px;
+    font-size: 12px;
+}
+
+.text-btn:hover {
+    text-decoration: underline;
+}
+
+
+/* 7. STAT CARDS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.stat-card {
+    padding: 20px;
+    border-radius: 17px;
+    min-width: 0;
+}
+
+.stat-card span,
+.stat-card strong,
+.stat-card small {
+    display: block;
+}
+
+.stat-card span {
+    font-size: 12px;
+    color: #695c72;
+}
+
+.stat-card strong {
+    font-size: 25px;
+    margin: 12px 0 7px;
+    color: #44354e;
+    overflow-wrap: anywhere;
+}
+
+.stat-card small {
+    font-size: 11px;
+    color: #88798f;
+}
+
+.lavender {
+    background: #e7dafa;
+}
+
+.peach {
+    background: #f9e1d7;
+}
+
+.mint {
+    background: #d9eee3;
+}
+
+.yellow {
+    background: #f7edc9;
+}
+
+
+/* 8. PANELS */
+
+.panel {
+    background: white;
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 18px rgba(90,65,120,0.045);
+    min-width: 0;
+}
+
+.panel h3 {
+    font-size: 17px;
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.panel-heading p,
+.subtext {
+    font-size: 12px;
+    color: #998ba1;
+    margin-top: 6px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 18px;
+}
+
+
+/* 9. GRAPH */
+
+.bar-chart {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 10px;
+    height: 190px;
+    padding: 12px 5px;
+}
+
+.chart-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    min-width: 0;
+}
+
+.bar-space {
+    width: 100%;
+    height: 130px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.chart-bar {
+    width: 55%;
+    min-height: 4px;
+    background: linear-gradient(to top, #7950c9, #c5a8f5);
+    border-radius: 10px 10px 3px 3px;
+    transition: height 0.4s;
+}
+
+.chart-column strong,
+.chart-column small {
+    font-size: 11px;
+}
+
+.chart-column small {
+    color: #8b7e98;
+}
+
+.large-chart {
+    height: 240px;
+}
+
+.large-chart .bar-space {
+    height: 180px;
+}
+
+
+/* 10. MOOD */
+
+.mood-options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.mood-options button {
+    width: 49px;
+    height: 45px;
+    background: #f0e8fa;
+    border: 1px solid #e1d4f0;
+    border-radius: 12px;
+    color: #7655a0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.mood-options button.selected {
+    background: #c9b0eb;
+    color: white;
+}
+
+.mood-message {
+    font-size: 13px;
+    font-weight: bold;
+    color: #7656a0;
+}
+
+.motivation {
+    color: #95869f;
+    font-size: 12px;
+    margin-top: 9px;
+    line-height: 1.6;
+}
+
+
+/* 11. MISSION ITEMS */
+
+#missionForm {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #e3d9ed;
+    border-radius: 10px;
+    background: #fcfaff;
+    color: #42364d;
+    outline: none;
+    font-size: 13px;
+    max-width: 100%;
+}
+
+input:focus,
+select:focus {
+    border-color: #a989d3;
+}
+
+#missionInput {
+    flex: 1;
+    min-width: 150px;
+}
+
+.mission-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    border-bottom: 1px solid #f0eaf5;
+}
+
+.mission-check {
+    width: 17px;
+    height: 17px;
+    accent-color: #8960bd;
+}
+
+.mission-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.mission-info strong,
+.mission-info small {
+    display: block;
+}
+
+.mission-info strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.mission-info small {
+    font-size: 11px;
+    color: #998ba1;
+    margin-top: 5px;
+}
+
+.mission-done .mission-info strong {
+    text-decoration: line-through;
+    color: #a69aaa;
+}
+
+.delete-mission,
+.delete-session {
+    border: none;
+    background: #f9e6e9;
+    color: #c36c80;
+    padding: 7px 10px;
+    border-radius: 8px;
+}
+
+.empty-message {
+    color: #9a8ca3;
+    font-size: 13px;
+    padding: 15px 0;
+}
+
+
+/* 12. FOCUS STUDIO */
+
+.focus-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.focus-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.focus-settings label {
+    font-size: 12px;
+    color: #776582;
+    font-weight: bold;
+}
+
+.focus-settings input,
+.focus-settings select {
+    width: 100%;
+}
+
+.timer-panel {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.timer-circle {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #eee2ff, #f8e4ef);
+    display: grid;
+    place-items: center;
+    margin: 22px 0;
+    border: 8px solid #dfcdf5;
+}
+
+.timer-circle strong {
+    display: block;
+    font-size: 39px;
+    color: #72509f;
+}
+
+.timer-circle small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #8d76a3;
+    margin-top: 8px;
+}
+
+.timer-panel > p {
+    color: #8e7d98;
+    font-size: 12px;
+    margin-bottom: 17px;
+}
+
+.timer-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.form-message {
+    color: #c16d7d;
+    font-size: 12px;
+    min-height: 18px;
+}
+
+.small-tip {
+    background: #efe4fb;
+    color: #765a98;
+    padding: 17px;
+    border-radius: 13px;
+    font-size: 13px;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+
+/* 13. WEEKLY GOAL */
+
+.goal-controls {
+    display: flex;
+    gap: 10px;
+    margin: 16px 0;
+    flex-wrap: wrap;
+}
+
+.goal-controls input {
+    width: 150px;
+}
+
+.goal-track,
+.subject-track {
+    width: 100%;
+    height: 12px;
+    background: #eee7f5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.goal-fill,
+.subject-fill {
+    height: 100%;
+    background: linear-gradient(to right, #a984d5, #d5a8e9);
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+.subject-item {
+    margin: 17px 0;
+}
+
+.subject-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.subject-label span {
+    color: #8f7da0;
+}
+
+
+/* 14. STUDY HISTORY */
+
+.session-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid #f0eaf5;
+    padding: 13px 0;
+}
+
+.session-item strong,
+.session-item small {
+    display: block;
+}
+
+.session-item strong {
+    font-size: 13px;
+}
+
+.session-item small {
+    color: #96869f;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.session-time {
+    color: #805bb0;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.history-actions {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+
+/* 15. ACHIEVEMENTS */
+
+.achievement-summary {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #e9dcf9;
+    padding: 23px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+}
+
+.achievement-summary strong {
+    font-size: 28px;
+    color: #7551a6;
+}
+
+.achievement-summary span {
+    color: #806d94;
+    font-size: 13px;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.badge-card {
+    text-align: center;
+    background: white;
+    padding: 23px 13px;
+    border-radius: 17px;
+    box-shadow: 0 5px 18px rgba(90,65,120,0.05);
+}
+
+.badge-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    background: #e9dcf9;
+    color: #8059b0;
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+    margin: 0 auto 14px;
+}
+
+.badge-card h3 {
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.badge-card p {
+    font-size: 11px;
+    color: #97889f;
+    line-height: 1.5;
+}
+
+.badge-card.locked {
+    opacity: 0.5;
+    background: #f5f1f7;
+}
+
+
+/* 16. TOAST */
+
+.toast {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #74509e;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-size: 13px;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.toast.show {
+    opacity: 1;
+}
+
+
+/* 17. FOOTER */
+
+footer {
+    text-align: center;
+    color: #9888a2;
+    font-size: 11px;
+    padding: 30px 10px;
+}
+
+footer strong {
+    display: block;
+    color: #8962b5;
+    margin-top: 7px;
+}
+
+
+/* 18. DARK THEME */
+
+body.dark {
+    background: #211c2b;
+    color: #eee5f5;
+}
+
+body.dark .sidebar {
+    background: #30263c;
+}
+
+body.dark .logo h2 {
+    color: #e1c8ff;
+}
+
+body.dark .profile,
+body.dark .sidebar-note,
+body.dark .panel,
+body.dark .date-card,
+body.dark .badge-card {
+    background: #352c42;
+    color: #eee5f5;
+}
+
+body.dark .nav-btn {
+    color: #d3c1e5;
+}
+
+body.dark .nav-btn.active,
+body.dark .nav-btn:hover {
+    background: #514064;
+    color: white;
+}
+
+body.dark .sidebar-note p,
+body.dark .profile small,
+body.dark .panel-heading p,
+body.dark .page-intro p,
+body.dark .subtext,
+body.dark .session-item small {
+    color: #c0afcf;
+}
+
+body.dark .welcome-banner {
+    background: linear-gradient(120deg, #48385e, #583c55);
+}
+
+body.dark .welcome-banner h2,
+body.dark .welcome-banner p {
+    color: #f6eaff;
+}
+
+body.dark .stat-card {
+    background: #40334d;
+}
+
+body.dark .stat-card span,
+body.dark .stat-card strong,
+body.dark .stat-card small {
+    color: #f0e5f8;
+}
+
+body.dark input,
+body.dark select {
+    background: #40354c;
+    color: white;
+    border-color: #59496a;
+}
+
+body.dark .mission-item,
+body.dark .session-item {
+    border-color: #51435e;
+}
+
+body.dark .timer-circle {
+    background: #463753;
+    border-color: #6d5484;
+}
+
+body.dark .timer-circle strong {
+    color: #e4c9ff;
+}
+
+body.dark .mood-options button,
+body.dark .secondary-btn {
+    background: #514064;
+    color: white;
+    border-color: #67547b;
+}
+
+body.dark .goal-track,
+body.dark .subject-track {
+    background: #51435e;
+}
+
+body.dark .achievement-summary,
+body.dark .small-tip {
+    background: #40334f;
+    color: #e2d1f3;
+}
+
+body.dark .achievement-summary strong,
+body.dark .achievement-summary span {
+    color: #eadbfa;
+}
+
+
+/* 19. MOBILE DESIGN */
+
+@media (max-width: 950px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    .profile,
+    .sidebar-note,
+    .sidebar-footer {
+        display: none;
+    }
+
+    .menu-heading {
+        display: none;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 8px;
+    }
+
+    .nav-btn {
+        white-space: nowrap;
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .theme-button {
+        align-self: flex-start;
+    }
+
+    .main-content {
+        padding: 19px;
+    }
+
+    .topbar h1 {
+        font-size: 23px;
+    }
+
+    .date-card {
+        font-size: 10px;
+        padding: 9px;
+    }
+
+    .welcome-banner {
+        padding: 22px;
+    }
+
+    .welcome-banner h2 {
+        font-size: 21px;
+    }
+
+    .banner-art {
+        font-size: 35px;
+    }
+
+    .focus-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 13px;
+    }
+
+    .stat-card strong {
+        font-size: 19px;
+    }
+
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        align-items: flex-start;
+    }
+}
